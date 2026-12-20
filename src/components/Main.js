@@ -40,7 +40,7 @@ class Main extends React.Component {
             <ImageJodie />
           </span>
 
-          <h3> Jodie | 28 ans | Réflexologue</h3>
+          <h3> Jodie | 30 ans | Réflexologue</h3>
 
           <p>
             « J’ai toujours eu un attrait pour <b>le soin, l’aide à la personne</b>,
@@ -321,7 +321,7 @@ class Main extends React.Component {
           <h2 className="major">Prendre rendez-vous</h2>
           <p>
             Les séances se dérouleront <b>à votre domicile</b>.<br />
-            Je me déplace dans un rayon d'environ <b>30km autour de Nort-sur-Erdre</b>.<br />
+            Je me déplace sur <b>Paris</b>.<br />
           </p>
           <h3>Mes horaires </h3>
           <p>
